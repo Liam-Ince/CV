@@ -31,3 +31,5 @@ Key Skills
 • Information and Media Literate. 
  
 I feel certain that the skill set will be of value to you and your organization. 
+
+Please kindly find and read through my CV in files as well.
